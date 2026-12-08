@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#05060B"/>
-  <text x="21" y="42" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="38" fill="#FFFFFF">a</text>
-  <rect x="40" y="37" width="10" height="10" rx="2.3" fill="#6A5CFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect x="0" y="0" width="64" height="64" rx="13" fill="#07080D"/>
+  <path d="M674 504Q562 504 505.5 466.0Q449 428 449 354Q449 286 494.5 247.5Q540 209 621 209Q722 209 791.0 281.5Q860 354 860 463V504ZM1221 639V0H860V166Q788 64 698.0 17.5Q608 -29 479 -29Q305 -29 196.5 72.5Q88 174 88 336Q88 533 223.5 625.0Q359 717 649 717H860V745Q860 830 793.0 869.5Q726 909 584 909Q469 909 370.0 886.0Q271 863 186 817V1090Q301 1118 417.0 1132.5Q533 1147 649 1147Q952 1147 1086.5 1027.5Q1221 908 1221 639Z" transform="translate(5 50) scale(0.034 -0.034)" fill="#FFFFFF"/>
+  <rect x="50" y="39" width="11" height="11" rx="1.8" fill="#7663FF"/>
 </svg>
